@@ -17,7 +17,7 @@ A comprehensive healthcare chatbot system that provides medical assistance, doct
 - System monitoring and statistics
 - AI model training and management
 
-## Technology Stack
+ Technology Stack
 
 ### Backend
 - Python 3.x
